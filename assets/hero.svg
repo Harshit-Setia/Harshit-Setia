@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cursor { animation: blink 1.1s step-end infinite; }
+    </style>
+    <clipPath id="topBarClip">
+      <rect x="1" y="1" width="858" height="38" rx="12" />
+    </clipPath>
+    <clipPath id="avatarClip">
+      <rect x="33" y="85" width="242" height="146" rx="3" />
+    </clipPath>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.5" fill="#000000" fill-opacity="0.28" />
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="348" rx="12" fill="#0b1016" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="1" y="1" width="858" height="38" fill="#101720" clip-path="url(#topBarClip)" />
+  <line x1="1" y1="39" x2="859" y2="39" stroke="#1e293b" stroke-width="1" />
+
+  <circle cx="22" cy="20" r="5" fill="#ff5f56" />
+  <circle cx="38" cy="20" r="5" fill="#ffbd2e" />
+  <circle cx="54" cy="20" r="5" fill="#27c93f" />
+  <text x="430" y="24" text-anchor="middle" class="mono" fill="#94a3b8" font-size="12.5">Harshit-Setia@github: ~/profile - zsh</text>
+  <text x="838" y="24" text-anchor="end" class="mono" fill="#566578" font-size="12">tmux 3.4</text>
+
+  <!-- Pane 0: Identity -->
+  <rect x="16" y="52" width="276" height="248" rx="8" fill="#080c11" stroke="#1b2634" stroke-width="1" />
+  <text x="32" y="73" class="mono" fill="#566578" font-size="11.5">[pane 0: identity]</text>
+
+  <rect x="32" y="84" width="244" height="148" rx="4" fill="#05080b" stroke="#1f7a5c" stroke-width="1.5" />
+  <g clip-path="url(#avatarClip)">
+    <image x="84" y="86" width="140" height="144" preserveAspectRatio="xMidYMid slice" style="image-rendering: pixelated; image-rendering: crisp-edges;" href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACgAKAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AOb07TIHtICYYzlFPKD0rI8XzDTEgt7VESWUEsRGOB25x9a7HSYgLC34/wCWS/yFVPEemxXy2paJCUfJZl/hA6E+nWqBnkxnkyemfXvWtoesra3Kw3kccls5wSy5Ke49qv3Ggu8sv+iRqM5Dq2AB9Kxo9LaTVEtQwClwC5PQE9aLMR391p8CxsRBH0/uisz7HD/zyT/vkV091CEgKjoq4H5Vk7BSYzpNMUHT7XHXyk/kKzPGMEjaOpUoFEg3bjjjB7/WqGleIYrWzzcsQiKigDkkkdqi1fxtaz2sltFZJNGwwxn5U/hTA5ptXFrbfZzcLKMcbe1XfBlsdS1kylAUj+die2OmPxrlfLR2LBQATnA7VdsdZu9Gn82yl8tiMEYyCPcU7ises36bYX+hrDwKw7fx+8sLR6hbgkjh4uP0NN/4S/Tv7k//AHwP8akZy0t8WjUA4wB/Kq7zbhjPcVAaB2ouIkDlTwcU0sScmkpKQwJoyP7v60HoKbQB/9k=" />
+    <rect x="32" y="84" width="244" height="148" fill="url(#scanlines)" />
+  </g>
+
+  <text x="32" y="257" class="mono" fill="#26d096" font-size="12.5">$ whoami</text>
+  <text x="32" y="279" class="mono" fill="#e6edf3" font-size="13" font-weight="600">Harshit-Setia (Harshit)</text>
+  <rect x="218.5" y="266" width="7.5" height="15" fill="#26d096" class="cursor" />
+
+  <!-- Pane 1: Neofetch -->
+  <rect x="306" y="52" width="538" height="248" rx="8" fill="#080c11" stroke="#1b2634" stroke-width="1" />
+  <text x="324" y="73" class="mono" fill="#566578" font-size="11.5">[pane 1: neofetch --github]</text>
+  <text x="324" y="92" class="mono" fill="#58a6ff" font-size="13" font-weight="600">Harshit-Setia@github.com</text>
+
+  <text x="324" y="116" class="mono" fill="#26d096" font-size="12.5">user</text>
+  <text x="386" y="116" class="mono" fill="#566578" font-size="12.5">:</text>
+  <text x="400" y="116" class="mono" fill="#e6edf3" font-size="12.5" font-weight="600">Harshit (@Harshit-Setia)</text>
+
+  <text x="324" y="140" class="mono" fill="#26d096" font-size="12.5">bio</text>
+  <text x="386" y="140" class="mono" fill="#566578" font-size="12.5">:</text>
+  <text x="400" y="140" class="mono" fill="#c9d1d9" font-size="12.5">Software engineer &amp; open-source builder on GitHu…</text>
+
+  <text x="324" y="164" class="mono" fill="#26d096" font-size="12.5">stack</text>
+  <text x="386" y="164" class="mono" fill="#566578" font-size="12.5">:</text>
+  <text x="400" y="164" class="mono" fill="#e6edf3" font-size="12.5">JavaScript · Java · TypeScript</text>
+
+  <text x="324" y="188" class="mono" fill="#26d096" font-size="12.5">repos</text>
+  <text x="386" y="188" class="mono" fill="#566578" font-size="12.5">:</text>
+  <text x="400" y="188" class="mono" fill="#e6edf3" font-size="12.5">16 public · ★ 2 stars</text>
+
+  <text x="324" y="212" class="mono" fill="#26d096" font-size="12.5">social</text>
+  <text x="386" y="212" class="mono" fill="#566578" font-size="12.5">:</text>
+  <text x="400" y="212" class="mono" fill="#e6edf3" font-size="12.5">4 followers · GitHub</text>
+
+  <text x="324" y="236" class="mono" fill="#26d096" font-size="12.5">web</text>
+  <text x="386" y="236" class="mono" fill="#566578" font-size="12.5">:</text>
+  <text x="400" y="236" class="mono" fill="#e6edf3" font-size="12.5">github.com/Harshit-Setia</text>
+
+  <g>
+    <rect x="324" y="264" width="18" height="14" rx="2" fill="#1e293b" />
+    <rect x="348" y="264" width="18" height="14" rx="2" fill="#f87171" />
+    <rect x="372" y="264" width="18" height="14" rx="2" fill="#34d399" />
+    <rect x="396" y="264" width="18" height="14" rx="2" fill="#fbbf24" />
+    <rect x="420" y="264" width="18" height="14" rx="2" fill="#60a5fa" />
+    <rect x="444" y="264" width="18" height="14" rx="2" fill="#e879f9" />
+    <rect x="468" y="264" width="18" height="14" rx="2" fill="#38bdf8" />
+    <rect x="492" y="264" width="18" height="14" rx="2" fill="#f1f5f9" />
+  </g>
+  <text x="826" y="275" text-anchor="end" class="mono" fill="#566578" font-size="11">shell: zsh · live api</text>
+
+  <!-- tmux Status Bar -->
+  <line x1="1" y1="312" x2="859" y2="312" stroke="#1e293b" stroke-width="1" />
+  <rect x="16" y="320" width="62" height="20" rx="3" fill="#19d38a" />
+  <text x="47" y="334" text-anchor="middle" class="mono" fill="#04130d" font-size="11" font-weight="700">NORMAL</text>
+  <text x="90" y="334" class="mono" fill="#e6edf3" font-size="12" font-weight="600">0:profile*</text>
+  <text x="172" y="334" class="mono" fill="#94a3b8" font-size="12">1:repos  2:widgets</text>
+  <text x="838" y="334" text-anchor="end" class="mono" fill="#566578" font-size="11.5">UTF-8 | LIVE | 100%</text>
+</svg>

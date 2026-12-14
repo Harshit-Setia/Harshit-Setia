@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 38" width="170" height="38">
+  <rect x="1" y="1" width="168" height="36" rx="8" fill="#0b1016" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="14" y="15.5" width="7" height="7" rx="1.5" fill="#19d38a" />
+  <text x="29" y="23.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#e6edf3" font-size="13.5" font-weight="700">16 Repositories</text>
+</svg>
