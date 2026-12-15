@@ -9,10 +9,10 @@
   <line x1="1" y1="40" x2="421" y2="40" stroke="#1b2634" stroke-width="1" />
 
   <circle cx="19" cy="21" r="3.5" fill="#fbbf24" />
-  <text x="31" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#e6edf3" font-size="13" font-weight="700">[4] DSA</text>
+  <text x="31" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#e6edf3" font-size="13" font-weight="700">[4] Learning-JAVA</text>
   <text x="404" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#566578" font-size="12">Java</text>
 
-  <text x="18" y="67" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#fbbf24" font-size="12.5">&gt; github.com/Harshit-Setia/DSA</text>
+  <text x="18" y="67" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#fbbf24" font-size="12.5">&gt; github.com/Harshit-Setia/Learning-JAVA</text>
   <text x="18" y="95" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#c9d1d9" font-size="12.5">Open-source Java repository by</text>
   <text x="18" y="116" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#c9d1d9" font-size="12.5">@Harshit-Setia.</text>
 

@@ -9,13 +9,13 @@
   <line x1="1" y1="40" x2="421" y2="40" stroke="#1b2634" stroke-width="1" />
 
   <circle cx="19" cy="21" r="3.5" fill="#60a5fa" />
-  <text x="31" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#e6edf3" font-size="13" font-weight="700">[3] Harshit-Setia</text>
-  <text x="404" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#566578" font-size="12">Code</text>
+  <text x="31" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#e6edf3" font-size="13" font-weight="700">[3] Eco-eye</text>
+  <text x="404" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#566578" font-size="12">JavaScript</text>
 
-  <text x="18" y="67" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#60a5fa" font-size="12.5">&gt; github.com/Harshit-Setia/Harshit-Setia</text>
-  <text x="18" y="95" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#c9d1d9" font-size="12.5">Open-source Code repository by</text>
+  <text x="18" y="67" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#60a5fa" font-size="12.5">&gt; github.com/HanuBabbar/Eco-eye</text>
+  <text x="18" y="95" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#c9d1d9" font-size="12.5">Open-source JavaScript repository by</text>
   <text x="18" y="116" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#c9d1d9" font-size="12.5">@Harshit-Setia.</text>
 
   <line x1="14" y1="154" x2="408" y2="154" stroke="#141e29" stroke-width="1" />
-  <text x="18" y="175" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#566578" font-size="12">Code  ·  ★ 0  ·  Forks 0  ·  OSS</text>
+  <text x="18" y="175" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#566578" font-size="12">JavaScript  ·  ★ 2  ·  Forks 3  ·  OSS</text>
 </svg>
